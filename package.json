@@ -1,0 +1,30 @@
+{
+  "name": "spec-lite",
+  "version": "0.1.0",
+  "description": "Требования и доказательства: спека на один файл, критерии с командами, evidence вместо отчётов",
+  "type": "module",
+  "bin": {
+    "spec-lite": "bin/spec-lite.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "template.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/",
+    "selftest": "node src/selftest.mjs"
+  },
+  "keywords": [
+    "spec-driven",
+    "requirements",
+    "acceptance-criteria",
+    "evidence",
+    "agent"
+  ]
+}
